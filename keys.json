@@ -1,0 +1,20 @@
+{
+    "_meta": {
+        "sistem": "Ragnar Key System",
+        "versiyon": "1.0.4",
+        "olusturan": "swetozel",
+        "tarih": "2026-12-04 ...",
+        "aciklama": "Bu dosya key ve kullanim kayitlarini tutar...",
+        "lisans": "MIT",
+        "destek": "https://swetozelapi.onrender.com",
+        "notlar": "Keyler rastgele 16 karakterli hex...",
+        "ornekler": { ... },
+        "uyarilar": [ ... ],
+        "degisiklikler": { ... },
+        "istatistik": {
+            "toplam_key": 0,
+            "toplam_check": 0,
+            "son_check": null
+        }
+    }
+}
